@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成的数据包（体积大，可本地重新生成）
+*.zip
+
+# 临时/日志文件
+*.tmp
+*.log
+
+# 私钥与敏感材料（公开仓库勿提交）
+*.key
+*.private
+cert_chain/*.key
+cert_chain/*.private
